@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello! I'm Sumayya 👋<br><br>I am a Computer Science Engineering student with an interest in Full Stack Web Development and Machine Learning.<br><br>🔹 Skills: Python, C, Java, HTML, CSS, SQL ,JavaScript, React.js, Node.js<br>🔹 Building: Responsive web applications and AI-based projects  <br>🔹 Exploring: MERN Stack, Cloud Technologies, and Software Development<br><br>I enjoy turning ideas into functional applications and continuously improving my technical skills.
+Hello! I'm Sumayya 👋<br><br>I am a Computer Science Engineering student with an interest in Full Stack Web Development and Machine Learning.<br><br>🔹 Skills: Python, C, Java, HTML, CSS, SQL ,JavaScript, DSA, Node.js<br>🔹 Building: Responsive web applications and AI-based projects  <br>🔹 Exploring: Python, Cloud Technologies, and Software Development<br><br>I enjoy turning ideas into functional applications and continuously improving my technical skills.
 
 
 ## 🌐 Socials:
